@@ -1,0 +1,68 @@
+body{
+    background-image:url(fondo3.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    min-height: 100vh;
+    background-size: cover;
+    color: rgb(241, 233, 222);
+}
+h1#titulo{
+    color: rgb(181, 160, 97);
+    margin: 0;
+    font-family: 'Cinzel', serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+#principal{
+    font-size: 20px;
+    color: red;
+}
+h2{
+    margin: 0;
+    color: rgb(241, 233, 222);
+    font-family: 'Cinzel', serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+h3{
+    margin: 0;
+    color: rgb(241, 233, 222);
+    font-family: 'Cinzel', serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+img{
+    height: 100px;
+    width: 100px;
+}
+.archivo{
+    border: 2px solid ;
+    border-color: rgb(241, 233, 222);
+    margin-bottom: 10px;
+    float: bottom;
+    overflow:auto;
+}
+.derecha{
+    float: left;
+    margin-right:10px ;
+    border-right: 2px solid rgb(241, 233, 222);
+    
+    
+}
+span{
+    color: rgb(181, 160, 97);
+}
+div:hover{
+    background-color: rgba(42, 165, 108, 0.219);
+}
+div:active{
+    background-color: rgba(63, 165, 42, 0.219);
+}
+a{
+    color: inherit;
+    text-decoration: none;
+}

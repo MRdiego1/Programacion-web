@@ -1,0 +1,21 @@
+h1{
+    text-align: center;
+    color: blue;
+}
+body{
+    background-color: rgb(174, 184, 47);
+}
+.blanco{
+    background-color: white;
+}
+.negro{
+    background-color: black;
+    color: white;
+}
+td{
+    width: 1cm;
+    height: 1cm;
+}
+table{
+    text-align: center;
+}

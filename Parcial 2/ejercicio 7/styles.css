@@ -1,0 +1,46 @@
+body{
+    background-color: rgb(38, 115, 82);
+}
+h1{
+    color:white;
+    text-shadow: 3px 3px 3px #000;
+}
+p{
+    color: white; 
+    text-align: justify;
+}
+.centro{
+    text-align: center;
+    border: rgb(51, 121, 178) 3px solid;
+    border-style: dashed;
+    margin-left: 30%;
+    margin-right: 30%;
+    background-color: blue;
+}
+.izquierda{
+    text-align: left;
+    border:rgb(128, 36, 0) 20px solid;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    margin-right: 50%;
+    padding: 10px;
+    background-color: rgb(179, 87, 51);
+}
+.derecha{
+    text-align: right;
+    border:rgb(128, 72, 0) 20px solid;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 50%;
+    padding: 10px;
+    background-color: rgb(179, 123, 51);
+}
+.intro{
+    border:black 10px solid;
+    border-radius: 30px;
+    margin-left: 25%;
+    margin-right: 25%;
+    padding: 20px;
+    background-color: white;
+    color:black
+}

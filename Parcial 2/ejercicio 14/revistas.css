@@ -1,0 +1,34 @@
+body{
+    background-color: hwb(240 50% 10%);
+    color: black;
+    font-family: arial;
+    line-height: 125%;
+    text-align:center ;
+    hyphens: auto;
+}
+
+section {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+article {
+    display: flex;
+    flex-direction:column;
+    width: 300px;
+    margin: 20px;
+    padding: 10px;;
+    border: lightgray 3px solid;
+    background-color: hwb(240 40% 20%);
+}
+
+header {
+    display: flex;
+    flex-direction:row;
+    align-items:center;
+}
+
+h2 {
+    margin-right: 10px;
+    font-size: 25px;
+}
